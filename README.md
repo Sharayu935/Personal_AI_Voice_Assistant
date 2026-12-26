@@ -51,7 +51,7 @@ Example format:
 
 ```json
 {
-  "Pooja": "919876543210"
+  "Pooja": "91xxxxxxxx"
 }
 ```
 
